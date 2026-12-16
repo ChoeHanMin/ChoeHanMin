@@ -325,11 +325,11 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 # 📌 Recently Active
 
 <!-- RECENT-ACTIVITY:START -->
+- 🔧 [`mini-court`](https://github.com/ChoeHanMin/mini-court) <sub>(2026-12-16)</sub>
 - 🔧 [`PatchSquad`](https://github.com/ChoeHanMin/PatchSquad) <sub>(2026-12-15)</sub>
 - 🔧 [`choehanmin.github.io`](https://github.com/ChoeHanMin/choehanmin.github.io) <sub>(2026-12-15)</sub>
 - 🔧 [`soodalgames-website`](https://github.com/ChoeHanMin/soodalgames-website) <sub>(2026-12-15)</sub>
 - 🔧 [`color-debt`](https://github.com/ChoeHanMin/color-debt) <sub>(2026-12-14)</sub>
-- 🔧 [`stress-smash`](https://github.com/ChoeHanMin/stress-smash) <sub>(2026-12-14)</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 <br>
