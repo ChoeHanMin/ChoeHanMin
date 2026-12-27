@@ -247,7 +247,7 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 </div>
 
 <div align="center">
-<a href="https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222"><img src="https://img.shields.io/badge/%F0%9F%93%84_VIEW_FULL_RESUME-1F2A44?style=for-the-badge" alt="View full résumé PDF" /></a>
+<a href="https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261227"><img src="https://img.shields.io/badge/%F0%9F%93%84_VIEW_FULL_RESUME-1F2A44?style=for-the-badge" alt="View full résumé PDF" /></a>
 </div>
 
 <br>
@@ -256,6 +256,10 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 <summary><b>🏅 Awards & Certifications</b> <sub>(click to expand)</sub></summary>
 <br>
 
+- 🤖 OpenAI Academy 공식 'AI Foundations' 과정 수료 — [인증서 보기](https://oaiacademy.credential.net/16d0cb57-9855-4cdc-8d89-8563ac2af214#acc.NeIlRwoC)
+- ☁️ Google Cloud 공식 생성형 AI 중급(Intermediate) 스킬 배지 취득 — [배지 보기](https://www.credly.com/badges/75db0653-2ad7-4b22-a0da-45b9b78e2085/public_url)
+- 🔷 IBM 공식 AI 배지 취득 — [배지 보기](https://www.credly.com/badges/296df7f2-0412-4079-8e6a-254f3664dd7f/public_url)
+- ✳️ Anthropic 공식 Claude 'AI Fluency: Framework and Foundations' 과정 수료 — [인증서 보기](https://academy.claude.com/verify/8dd8d89bf4acd04e01eb2924a7ee37cf)
 - 🥇 삼성 갤럭시 대학생 서포터즈 6기 **우수 활동상(MVP)** — 활동 인원 100명 중 단 2명에게만 수여, 상금 100만원
 - 👑 제2회 경기앵커사업단 G-앵커 창업 아이디어 경진대회 본선 — 개인 참가자로 유일하게 주제1·주제3 두 트랙 모두 **최우수상** 2관왕
 - 🏆 <HUFS CODEFESTIVAL 8> 알고리즘 트랙 **전체 3등** (한국외국어대학교 AI교육단과·Google Developer Groups 공동 주최, HUFSTORY 주관)
@@ -319,7 +323,7 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 
 > **"기술을 이해하는 기획자이자 기획을 이해하는 개발자"** — Python·C++·JavaScript 개발 역량과 MediaPipe·CLIP·FAISS·YOLOv8 AI 파이프라인 경험을 함께 갖추고, 창업 아이템 기획부터 MVP 개발까지 전 과정을 직접 수행합니다.
 
-<div align="center"><sub>전문은 <a href="https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222">이력서 PDF</a>의 '핵심 강점'에서 확인하실 수 있어요.</sub></div>
+<div align="center"><sub>전문은 <a href="https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261227">이력서 PDF</a>의 '핵심 강점'에서 확인하실 수 있어요.</sub></div>
 
 <br>
 
@@ -433,7 +437,7 @@ I've shipped **7 games** to Google Play & Steam (single HTML/CSS/JS PWA → TWA/
 
 **Tech stack:** Python · C++ · C · JavaScript · HTML/CSS · Electron · Android (TWA) · MediaPipe/CLIP/FAISS/YOLOv8 · Figma · Illustrator · Photoshop · Git/GitHub
 
-📄 [Full résumé (PDF)](https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222) · 🌐 [Portfolio site](https://www.choihanmin.com/) · 🎮 [Soodal Games](https://www.soodalgames.com/)
+📄 [Full résumé (PDF)](https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261227) · 🌐 [Portfolio site](https://www.choihanmin.com/) · 🎮 [Soodal Games](https://www.soodalgames.com/)
 
 <div align="center">
 <sub><a href="#top">↑ back to top / 한국어로 돌아가기</a></sub>
