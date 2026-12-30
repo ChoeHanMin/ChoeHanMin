@@ -248,6 +248,7 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 
 <div align="center">
 <a href="https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222"><img src="https://img.shields.io/badge/%F0%9F%93%84_VIEW_FULL_RESUME-1F2A44?style=for-the-badge" alt="View full résumé PDF" /></a>
+<a href="https://raw.githubusercontent.com/ChoeHanMin/ChoeHanMin/main/assets/choi-hanmin-dev-portfolio.pdf"><img src="https://img.shields.io/badge/%F0%9F%92%BB_VIEW_DEV_PORTFOLIO-B8862F?style=for-the-badge" alt="View developer-focused portfolio PDF" /></a>
 </div>
 
 <br>
@@ -433,7 +434,7 @@ I've shipped **7 games** to Google Play & Steam (single HTML/CSS/JS PWA → TWA/
 
 **Tech stack:** Python · C++ · C · JavaScript · HTML/CSS · Electron · Android (TWA) · MediaPipe/CLIP/FAISS/YOLOv8 · Figma · Illustrator · Photoshop · Git/GitHub
 
-📄 [Full résumé (PDF)](https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222) · 🌐 [Portfolio site](https://www.choihanmin.com/) · 🎮 [Soodal Games](https://www.soodalgames.com/)
+📄 [Full résumé (PDF)](https://choehanmin.github.io/portfolio/portfolio.pdf?v=20261222) · 💻 [Dev-focused portfolio (PDF)](https://raw.githubusercontent.com/ChoeHanMin/ChoeHanMin/main/assets/choi-hanmin-dev-portfolio.pdf) · 🌐 [Portfolio site](https://www.choihanmin.com/) · 🎮 [Soodal Games](https://www.soodalgames.com/)
 
 <div align="center">
 <sub><a href="#top">↑ back to top / 한국어로 돌아가기</a></sub>
