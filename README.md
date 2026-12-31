@@ -385,11 +385,11 @@ Flappy Bird 스타일의 Canvas 2D 아케이드 게임. 4종 캐릭터와 히든
 # 📰 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026년 말은 떠나갔고, 2027년 양을 맞이합시다](https://blog.naver.com/choehanmin/224538614604?fromRss=true&trackingCode=rss)
 - [삼성 X Google X 젠틀몬스터 AI 안경 직접 착용 후기｜기능 총정리](https://blog.naver.com/choehanmin/224532657174?fromRss=true&trackingCode=rss)
 - [스타즈 5명이 Z 폴드8 하나 들고 전주에 갔더니 | 전주 한옥마을 당일치기 여행](https://blog.naver.com/choehanmin/224532397085?fromRss=true&trackingCode=rss)
 - [갤럭시 대학생 서포터즈 6기, 마지막 날 — MVP 받고 왔어요](https://blog.naver.com/choehanmin/224526995536?fromRss=true&trackingCode=rss)
 - [육남이몽 : 갤럭시 남자 6명, 강릉 당일치기 다녀왔어요](https://blog.naver.com/choehanmin/224517738839?fromRss=true&trackingCode=rss)
-- [[이기적 컴활 서포터즈] 2027 이기적 컴활 2급 서포터즈 합격! 4주 합격 계획 공개](https://blog.naver.com/choehanmin/224498144401?fromRss=true&trackingCode=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center"><sub>업데이트되면 <a href="https://m.blog.naver.com/choehanmin">Naver Blog</a>에서 자동으로 최신 글 5개가 여기 채워집니다.</sub></div>
